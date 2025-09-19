@@ -1,0 +1,80 @@
+h1, h2, p {
+    text-align: center;
+        }
+body {
+    background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+    padding: 20px;
+}
+.menu {
+    width: 80%;
+    background-color: burlywood;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    max-width: 500px; /*paso 53*/
+}
+.menu h1 { /* paso 54*/
+    font-family: Impact, serif;
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 15px;    
+}
+.menu h2 { /* paso 55*/
+    font-family: Impact, serif;
+    font-size: 30px;
+}
+.img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.flavor, .dessert {
+    text-align: left;
+    width: 75%;
+}
+.price {
+    text-align: right;
+    width: 25%;
+}
+.item p {
+    display: inline-block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 18px
+    ;
+}
+.established {  /*paso 56*/
+    font-style: italic;
+}
+hr{
+    height: 2px;
+    background-color: brown;
+    border-color: brown;
+}
+.bottom-line{
+    margin-top: 25px;
+}
+/* footer*/
+footer {
+    font-size: 14px;
+}
+footer a {
+    color: black;
+}
+a:visited { /*el paso 79 dice que el color debe ser negro cuando se haya visitado el link pero el paso 76 pide que sea gris, queda en negro*/
+    color: black;
+    /*color: grey;*/
+}
+a:hover {
+    color: brown;
+}
+a:active { /*el paso 79 dice que el color debe ser marron cuando se este presionando el link pero el paso 78 pide que sea blanco, queda en marron*/
+    color: brown;
+    /*color: white;*/
+}
+.address{
+    margin-bottom: 5px;
+}
